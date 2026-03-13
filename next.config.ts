@@ -1,7 +1,16 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async rewrites() {
+    return {
+      afterFiles: [
+        {
+          source: "/projects/devmetrics",
+          destination: "/projects/devmetrics/index.html",
+        },
+      ],
+    };
+  },
 };
 
 export default nextConfig;

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/c/Users/camer/OneDrive/Desktop/devmetrics\" && npm install 2>&1)",
+      "Bash(cd \"C:\\\\Users\\\\camer\\\\OneDrive\\\\Desktop\\\\portfolio\\\\public\\\\projects\\\\devmetrics\" && npm run build 2>&1)"
+    ]
+  }
+}

@@ -15,12 +15,24 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "devmetrics",
+    title: "DevMetrics",
+    description:
+      "GitHub analytics dashboard built with Next.js 14. Enter any GitHub username to instantly view contribution heatmaps, language breakdowns, streak counters, annual stats, and top repositories — all fetched client-side via the GitHub REST API.",
+    tech: ["Next.js", "TypeScript", "React", "Recharts", "Tailwind"],
+    year: "2025",
+    image: "/images/DevMetrics.svg",
+    category: "Full Stack",
+    demoPath: "/projects/devmetrics",
+    demoEntry: "/projects/devmetrics",
+  },
+  {
     id: "access-portal",
     title: "Company Access Portal",
     description:
       "Internal access management system built during internship at Cyber1Solutions. Handles authentication, role-based permissions, and employee onboarding flows.",
     tech: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
-    year: "2023",
+    year: "2024",
     image: "/images/CompanyPortal.png",
     category: "Full Stack",
     demoPath: "/projects/access-portal",
